@@ -29,7 +29,7 @@ Building useful websites, Android apps and creative digital projects.
 <div align="center">🔒 FocusLock
 
 <a href="https://focuslockz.vercel.app/">
-<img src="https://focuslockz.vercel.app/assets/screenshots/home.webp" width="240" alt="FocusLock Android App Home Screen"/>
+<img src="https://focuslockz.vercel.app/assets/icons/logo-512.png" width="240" alt="FocusLock Android App Home Screen"/>
 </a>Take control of your screen time.
 
 An Android application designed to help manage app usage, set daily limits and build better focus habits.
