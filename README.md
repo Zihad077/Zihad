@@ -1,6 +1,6 @@
 Zihad Hossen
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=36&duration=2800&pause=1000&color=20B8E5&center=true&vCenter=true&width=750&height=125&lines=ZIHAD+HOSSEN;STUDENT+%7C+DEVELOPER;BUILDING+DIGITAL+EXPERIENCES;TURNING+IDEAS+INTO+REALITY" />Student · Developer · Content Creator
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=36&duration=2800&pause=1000&color=20B8E5&center=true&vCenter=true&width=750&height=125&lines=ZIHAD+HOSSEN;STUDENT+%7C+DEVELOPER;BUILDING+DIGITAL+EXPERIENCES;TURNING+IDEAS+INTO+REALITY" />.      Student · Developer · Content Creator
 
 Building useful websites, Android apps and creative digital projects.
 
